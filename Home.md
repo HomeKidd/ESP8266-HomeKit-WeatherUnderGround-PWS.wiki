@@ -1,10 +1,10 @@
 # Welcome to the  HomeKit WeatherUnderGround PWS wiki!
 <img src="https://icons.wxug.com/i/o/redesign/logo.gif" class="center" width="300"/>
+
 ------
 [![Instagram URL](https://img.shields.io/twitter/url/https/www.instagram.com/homekidd?label=Follow&logo=instagram&style=social)](https://www.instagram.com/homekidd) [![FaceBook URL](https://img.shields.io/twitter/url/https/www.facebook.com/HomeKiid?label=Like&logo=facebook&style=social)](https://www.facebook.com/HomeKiid) [![YouTube URL](https://img.shields.io/twitter/url/https/www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA?label=Follow&logo=youtube&style=social)](https://www.youtube.com/channel/UCkqC_6j1uyYVv7SO3jPe7KA)
 ------
 
-ESP8266 based  HomeKit Weather Underground PWS Weather Station using [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C) temperature, humidity, barometric pressure sensor, [VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj) UV Index sensor, [BH1750](https://s.click.aliexpress.com/e/_dTwkemh) light sensor and an [MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF).
 
 **Features:**
 
