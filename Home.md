@@ -25,11 +25,18 @@
 
 ## [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C) Temperature, Humidity, Barometric Pressure Sensor
 
+Bosch BME280 sensor is the most important sensor in this project, because it used for Temperature, Humidity, Pressure and Dew Point measuring. **Without that sensor the PWS won't work. BMP280 and BMP180 are NOT suitable for this project!**
+
 
 ## [VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj) UV Index Sensor 
 
+This [sensor](https://cdn.sparkfun.com/assets/3/c/3/2/f/veml6075.pdf) is capable of detecting UV-A and UV-B intensity and also calculate the UV Index.
 
 ## [BH1750](https://s.click.aliexpress.com/e/_dTwkemh) Light Sensor
 
+BH1750FVI Light sensor is used for reading Lux values within HomeKit, but Solar Radiation values are also calculated based on this sensor. Point the BH1750 sensor towards the sky, but **avoid direct sunlight** hitting the sensor!
+
 
 ## [MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF)
+
+The calculations used for the rain accumulation are based on the **exact same** MISOL sensor! If You use other (or DIY) Rain Gauge / Tipping Bucket the readings will be incorrect! Also please note that currently the daily / hourly rain measurements reseted via a simple timer. You may have problems like rain readings will reset only the next day, not 00:00! 
