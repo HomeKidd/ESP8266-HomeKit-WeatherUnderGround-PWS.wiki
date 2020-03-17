@@ -26,6 +26,7 @@
 ## [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C) Temperature, Humidity, Barometric Pressure Sensor
 
 Bosch BME280 sensor is the most important sensor in this project, because it used for Temperature, Humidity, Pressure and Dew Point measuring. **Without that sensor the PWS won't work. BMP280 and BMP180 are NOT suitable for this project!**
+Also I have to mention, BME280 is a very sensitive sensor and you will definitely need a proper [Radiation Shield](https://www.google.com/search?q=radiation+shield). 
 
 
 ## [VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj) UV Index Sensor 
