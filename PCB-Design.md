@@ -19,6 +19,7 @@
 [JST HX2.54 4P](https://s.click.aliexpress.com/e/_dXoUj9x)<br/>
 [5.5x2.1 DC Jack](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
 [DC Power Supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
+[8010 5V DC Fan](https://s.click.aliexpress.com/e/_dXzg6kJ)<br/>
 
 
 **You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/Apple_Homekit_Weather_UnderGround_PWS.html).**
