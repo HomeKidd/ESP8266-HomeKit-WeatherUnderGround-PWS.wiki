@@ -46,4 +46,4 @@ The calculations used for the rain accumulation are based on the **exact same** 
 
 All the measurements are smoothened with [EWMA filter](https://en.wikipedia.org/wiki/Moving_average). More about that [here](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/).
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/EWMA_filter.jpg" class="center" width="450"/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/EWMA_filter.jpg" class="center" width="700"/>
