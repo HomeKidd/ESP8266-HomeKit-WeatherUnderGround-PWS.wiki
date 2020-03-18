@@ -1,0 +1,8 @@
+# Radiation Shield Parts
+
+[8010 5VDC Fan](https://s.click.aliexpress.com/e/_dXzg6kJ)<br/>
+[5mm Threaded rod 3pcs 50cm long](https://s.click.aliexpress.com/e/_d7bgZNd)<br/>
+[M5 screw nuts](https://s.click.aliexpress.com/e/_d6iRQ35)<br/>
+[M5 Screw Spacer](https://s.click.aliexpress.com/e/_d7S4YWx)<br/>
+[Venturi Hose Filter (BME280 protective cap)](https://s.click.aliexpress.com/e/_dYm9SYn)<br/>
+[JST XH2.54 4 pin and 3 pin cable](https://s.click.aliexpress.com/e/_dTvIAiL)<br/>
