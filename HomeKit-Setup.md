@@ -18,7 +18,7 @@ _**Note:** If the given password and/or WU ID / WU KEY is wrong, you can Reset t
 <br/>
 In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Ifmage.PNG" width="700"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
 
 <br/><br/>
 Default  HomeKit code is `021-82-017`.
