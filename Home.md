@@ -41,3 +41,9 @@ BH1750FVI Light sensor is used for reading Lux values within HomeKit, but Solar 
 ## [MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF)
 
 The calculations used for the rain accumulation are based on the **exact same** MISOL sensor! If You use other (or DIY) Rain Gauge / Tipping Bucket the readings will be incorrect! Also please note that currently the daily / hourly rain measurements reseted via a simple timer. You may have problems like rain readings will reset only the next day, not 00:00! 
+
+# Filtered Measurements
+
+All the measurements are smoothened with [EWMA filter](https://en.wikipedia.org/wiki/Moving_average). More about that [here](https://www.megunolink.com/articles/coding/3-methods-filter-noisy-arduino-measurements/).
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/EWMA_filter.jpg" class="center" width="450"/>
