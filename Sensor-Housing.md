@@ -10,3 +10,4 @@
 [IP68 Junction box 2 (min. 85x85mm)](https://s.click.aliexpress.com/e/_d6DMBQP)<br/>
 [IP68 Junction box 3 (min. 85x85mm)](https://s.click.aliexpress.com/e/_dUAatyj)<br/>
 [Waterproof Cable Gland](https://s.click.aliexpress.com/e/_d9d05vz)<br/>
+[Heat Insulation Foam (optional)](https://s.click.aliexpress.com/e/_dWrxeTd)<br/>
