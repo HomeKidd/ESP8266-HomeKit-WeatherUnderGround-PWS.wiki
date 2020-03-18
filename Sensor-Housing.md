@@ -6,3 +6,7 @@
 [M5 Screw Spacer](https://s.click.aliexpress.com/e/_d7S4YWx)<br/>
 [Venturi Hose Filter (BME280 protective cap)](https://s.click.aliexpress.com/e/_dYm9SYn)<br/>
 [JST XH2.54 4 pin and 2 pin cable](https://s.click.aliexpress.com/e/_dTvIAiL)<br/>
+[IP68 Junction box 1 (min. 85x85mm)](https://s.click.aliexpress.com/e/_d8zTT95)<br/>
+[IP68 Junction box 2 (min. 85x85mm)](https://s.click.aliexpress.com/e/_d6DMBQP)<br/>
+[IP68 Junction box 3 (min. 85x85mm)](https://s.click.aliexpress.com/e/_dUAatyj)<br/>
+[Waterproof Cable Gland](https://s.click.aliexpress.com/e/_d9d05vz)<br/>
