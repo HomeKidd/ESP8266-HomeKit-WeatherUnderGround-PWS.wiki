@@ -5,4 +5,4 @@
 [M5 screw nuts](https://s.click.aliexpress.com/e/_d6iRQ35)<br/>
 [M5 Screw Spacer](https://s.click.aliexpress.com/e/_d7S4YWx)<br/>
 [Venturi Hose Filter (BME280 protective cap)](https://s.click.aliexpress.com/e/_dYm9SYn)<br/>
-[JST XH2.54 4 pin and 3 pin cable](https://s.click.aliexpress.com/e/_dTvIAiL)<br/>
+[JST XH2.54 4 pin and 2 pin cable](https://s.click.aliexpress.com/e/_dTvIAiL)<br/>
