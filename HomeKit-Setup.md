@@ -16,9 +16,6 @@ _**Note:** If the given password and/or WU ID / WU KEY is wrong, you can Reset t
 # HomeKit Setup
 
 <br/>
-In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/>
-
-**For saving some resources, Sensor reading and uploading to Wunderground ONLY happens after pairing with HomeKit!**
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
 
@@ -30,6 +27,11 @@ Also You can scan this HomeKit QR code:
 
 <br/>
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/weather_qrcode.png" width="250"> <br/>
+
+In your iOS device, open Home App and follow normal steps to add a new accessory.<br/> Pairing setup takes about 30 seconds.<br/><br/>
+
+
+**For saving some resources, Sensor reading and uploading to Wunderground ONLY happens after pairing with HomeKit!**<br/>
 
 <br/>
 
