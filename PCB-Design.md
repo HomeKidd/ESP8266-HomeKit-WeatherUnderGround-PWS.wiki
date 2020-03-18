@@ -24,8 +24,8 @@
 
 **You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/Apple_Homekit_Weather_UnderGround_PWS.html).**
 
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_fronft.png" width="300">
-<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_bafck.png" width="300">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/Wunder_PCB_front.png" width="300">
+<img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/Wunder_PCB_back.png" width="300">
 
 
 |  Prefix |     Value     |    Package    |
