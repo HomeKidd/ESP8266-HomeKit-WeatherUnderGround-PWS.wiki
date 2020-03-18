@@ -1,3 +1,9 @@
+# Wunderground Setup
+
+You have to register a [Weather Underground account](https://www.wunderground.com) before you'll add this sensor to your Wi-Fi network! If you're done, save your weather station's ID and KEY and please keep in mind these are **case senstive** values because its essential to add these correctly on first setup! <br/> <br/> 
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wunder_website.png" width="700"> <br/> 
+
 # Wi-Fi Setup
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)<br/>
 You must configure wifi network before adding the accessory to HomeKit. To configure Wi-Fi settings, device generates its own Wi-Fi in AP mode. You must connect to it in order to setup your Wi-Fi network.  <br/>  <br/>  Simply take your iOS device, go to Setting -> Wi-Fi, and search for an SSID called **`HomeKid-`** followed by the module's MAC address and connect to it. For security reasons the AP is **password protected**!  <br/>  <br/> 
