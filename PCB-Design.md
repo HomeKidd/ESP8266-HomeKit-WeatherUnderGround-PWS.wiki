@@ -8,19 +8,20 @@
 ## v2.x.x PCB
 
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
-[AMS iAQ Core-C](http://s.click.aliexpress.com/e/KJ7eKX6s)<br/>
-[SHT3X sensors](http://s.click.aliexpress.com/e/qAfJeXuk)<br/>
-[1.3” SSD1306 OLED display](http://s.click.aliexpress.com/e/_sq6JHh)<br/>
+[Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
+[BH1750](https://s.click.aliexpress.com/e/_dTwkemh)<br/>
+[VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj)<br/>
+[MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
-[4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[microUSB 5.9mm 5P](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
-[2.54mm 90 degree female header](http://s.click.aliexpress.com/e/_s4xNOs)<br/>
+[JST HX2.54 4P](https://s.click.aliexpress.com/e/_dXoUj9x)<br/>
+[5.5x2.1 DC Jack](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
+[DC Power Supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
 
 
-**You can download the PCB Gerber files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor-Elgato-Eve-Room/raw/master/images/HomeKid_AirQfuality_v1.0.4.zip).**
+**You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/Apple_Homekit_Weather_UnderGround_PWS.html).**
 
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_fronft.png" width="300">
 <img border="0" alt="" src="https://github.com/HomeKidd/ESP8266-HomeKit-Air-Quality-Sensor/raw/master/images/pcb_bafck.png" width="300">
