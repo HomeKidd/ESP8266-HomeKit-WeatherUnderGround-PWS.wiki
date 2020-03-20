@@ -24,7 +24,7 @@ _**Note:** If the given password and/or WU ID / WU KEY is wrong, you can Reset t
 
 <br/>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/Image.PNG" width="700"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wunderground.PNG" width="700"/> </br></br>
 
 <br/><br/>
 Default  HomeKit code is `021-82-017`.
@@ -49,7 +49,7 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
 
 I've added  _HomeKit Characteristic_ for detecting Light Sensor, BME280 and VEML6075 sensor fault. If any of these doesn't work properly, HomeKit will notify you about this problem. When VEML6075 or BH1750 sensor has any fault, data uploaded to WunderGround will be 0 _(zero)_. If the BME280 has any problems **uploading to WunderGround will be turned OFF**!</br></br>
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/XS_fault.png" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wunder_fault.PNG" width="350"/> </br></br>
 
 # Barometric Pressure calibration
 The sensor works the same as an original [Elgato EVE Degree](https://www.evehome.com/en/eve-degree).</br>
@@ -61,6 +61,8 @@ After successful pairing, find the Sensor, and click the `Gear icon` at the uppe
 Other thing to mention is sadly **HomeKit NOT supports barometric pressure at the moment**, so you'll need 3rd party HomeKit apps (eg.: EVE) for reading these values!</br></br>
 
 <img src="https://github.com/HomeKidd/ESP8266-HomeKit-Weather-Station-BME280/raw/master/images/eve.gif" width="350"/> </br></br>
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/wunder_elevation.PNG" width="350"/> </br></br>
 
 # Reset
 
