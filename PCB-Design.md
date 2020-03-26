@@ -40,6 +40,7 @@
 |  C2   |  10uF   |  SMD 0805   |
 |  C3   |  10uF   |  SMD 0805   |
 |  C4   |  100nF   |  SMD 0805   |
+|  C5   |  10uF   |  SMD 0805   |
 |  U1   |  AMS1117-3.3   |  SOT223   |
 |  D1   |  1N4007   |  SOD-123F  |
 |  Reset   |  Tactile Button   |  6x6x7mm |
@@ -51,6 +52,7 @@
 |  BH1750   | Connector  | JST XH2.54 4P   |
 |  VEML6075   | Connector  | JST XH2.54 4P   |
 |  FAN   | Connector  | JST XH2.54 2P   |
+|  PMS7003   | Connector  | 1.27mm 2x5 pin female   |
 |  ESP8266  | (optional)  | - |
 |  Wemos D1 Mini  | (optional)  | - |
 
