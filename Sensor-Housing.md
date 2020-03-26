@@ -1,5 +1,6 @@
 # Radiation Shield Parts
 
+[Plant Pot Tray (white!)](https://s.click.aliexpress.com/e/_dYGrLPy)<br/>
 [8010 5VDC Fan](https://s.click.aliexpress.com/e/_dXzg6kJ)<br/>
 [5mm Threaded rod 3pcs 50cm long](https://s.click.aliexpress.com/e/_d7bgZNd)<br/>
 [M5 screw nuts](https://s.click.aliexpress.com/e/_d6iRQ35)<br/>
