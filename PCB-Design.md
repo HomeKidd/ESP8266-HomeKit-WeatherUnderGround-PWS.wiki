@@ -53,6 +53,9 @@
 |  FAN   | Connector  | JST XH2.54 2P   |
 |  ESP8266  | (optional)  | - |
 |  Wemos D1 Mini  | (optional)  | - |
+
+_**Note:** If you're using Wemos D1 Mini, ES12 board is not required! Also `R1` and `R2` resistors are only used when ESP12 board are used, for Wemos D1 Mini you please **do not** install these two components!_
+
 ------
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CEYEK69ZYG69S&source=url)
