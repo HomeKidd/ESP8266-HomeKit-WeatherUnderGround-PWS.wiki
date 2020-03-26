@@ -13,6 +13,7 @@
 [Bosch BME280](http://s.click.aliexpress.com/e/uTY0Z6C)<br/>
 [BH1750](https://s.click.aliexpress.com/e/_dTwkemh)<br/>
 [VEML6075](https://s.click.aliexpress.com/e/_dUdeNIj)<br/>
+[PMS7003](https://s.click.aliexpress.com/e/_dTMid6c)<br/>
 [MISOL Rain Gauge](https://s.click.aliexpress.com/e/_dYOWPMF)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
@@ -22,6 +23,7 @@
 [5.5x2.1 DC Jack](http://s.click.aliexpress.com/e/lqaMrxXE)<br/>
 [DC Power Supply](http://s.click.aliexpress.com/e/cOZG8tR2)<br/>
 [8010 5V DC Fan](https://s.click.aliexpress.com/e/_dXzg6kJ)<br/>
+[1.27mm 2x5 pin female](https://s.click.aliexpress.com/e/_d8yHbWK)<br/>
 
 
 **You can download the PCB Gerber files **or order the PCB** from [here](https://www.pcbway.com/project/shareproject/Apple_Homekit_Weather_UnderGround_PWS.html).**
