@@ -5,6 +5,11 @@
 
 <a href="https://www.pcbway.com/project/shareproject/Apple_Homekit_Weather_UnderGround_PWS.html"><img src="https://www.pcbway.com/project/img/images/frompcbway.png" alt="PCBWay HomeKit PWS" from="=Pcbway"/></a>
 
+--------
+
+[SALE!!! Soldering Gun](https://s.click.aliexpress.com/e/_dYdgx8W)<br/>
+**Use Promo Code: `7L0FDMSN6J94` and order over USD 10, get 10% off**
+
 [Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
 
 ## v2.x.x PCB
