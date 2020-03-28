@@ -12,3 +12,13 @@
 [IP68 Junction box 3 (min. 85x85mm)](https://s.click.aliexpress.com/e/_dUAatyj)<br/>
 [Waterproof Cable Gland](https://s.click.aliexpress.com/e/_d9d05vz)<br/>
 [Heat Insulation Foam (optional)](https://s.click.aliexpress.com/e/_dWrxeTd)<br/>
+
+# DIY Radiation Shield
+
+I've made a simple radiation shield from some white flower plot tray! 
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/IMG_8678_2.jpg" class="center" width="350"/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/IMG_8489_1.jpg" class="center" width="650"/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/IMG_8683_b.jpg" class="center" width="350"/>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/raw/master/images/IMG_8836_b.jpg" class="center" width="350"/>
+<img src="https://raw.githubusercontent.com/HomeKidd/ESP8266-HomeKit-WeatherUnderGround-PWS/master/images/IMG_8774_c.jpg" class="center" width="350"/>
