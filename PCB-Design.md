@@ -58,7 +58,7 @@ Since these projects are involve some **soldering** I highly recommend to buy a 
 |  Reset   |  Tactile Button   |  6x6x7mm |
 |  Serial   |  2.54mm 4P header   | (optional)   |
 |  PW1   |  DC Jack   |5.5x2.1mm   |
-|  Q1   |  BSS138  | SOT23-3   |
+|  Q2   |  BSS138  | SOT23-3   |
 |  Rain   |  RJ11  | RJ11 6P6C   |
 |  BME280   | Connector  | JST XH2.54 4P   |
 |  BH1750   | Connector  | JST XH2.54 4P   |
